@@ -1,0 +1,21 @@
+# Lovelift
+
+> A free iPhone gym tracker for couples. Two linked partners log their own sets and see each other's program, next workout and finished sets. It also works for one person.
+
+- App Store: https://apps.apple.com/app/id6793484121
+- Price: free, no subscription, no ads
+- Platform: iPhone only
+
+## Free workout plans (full sets and reps)
+
+- [A couples workout plan for 3 days a week](https://dottti.github.io/lovelift/couples-workout-plan/): A free 8-week gym plan for two. Three 45-minute days, every set and rep listed, with stations you swap so nobody waits.
+- [A 4-day couples gym routine](https://dottti.github.io/lovelift/couples-gym-routine-4-day/): A free 10-week upper/lower split for two people who already train. Four 50-minute days with every exercise, set and rep.
+- [A glute and shoulder plan for two](https://dottti.github.io/lovelift/glute-workout-for-couples/): A free 12-week glute and shoulder split written for two people. Four days a week with stations you swap.
+- [A 30-minute partner workout](https://dottti.github.io/lovelift/30-minute-partner-workout/): A free full-body partner workout with two pairs of dumbbells. Seven moves, 30 minutes, one of you on each move.
+- [A 4-day glute split](https://dottti.github.io/lovelift/4-day-glute-split/): A free 12-week glute split. Two lower days, two upper days, every exercise with sets, reps and rest.
+- [A 3-day glute plan for beginners](https://dottti.github.io/lovelift/3-day-glute-workout-plan/): A free beginner glute plan with no barbell squats. Two glute days and one upper day a week for 12 weeks.
+- [A glute and leg plan, 4 days a week](https://dottti.github.io/lovelift/glute-and-leg-workout-plan/): A free 10-week lower-body plan. Three leg and glute days plus one upper day, with sets, reps and rest times.
+- [A 3-day full-body plan for losing fat](https://dottti.github.io/lovelift/3-day-full-body-fat-loss-workout/): A free 8-week full-body plan with weights and short rests. Three 40-minute days, all sets and reps listed.
+- [A 20-minute glute workout at home](https://dottti.github.io/lovelift/20-minute-glute-workout-at-home/): A free glute and leg workout with no equipment. Five moves, 20 minutes, works in a hotel room.
+- [A 10-minute ab workout](https://dottti.github.io/lovelift/10-minute-ab-workout/): A free 10-minute ab workout with four floor moves. Add it to the end of any session.
+- [Glute challenge](https://dottti.github.io/lovelift/glute-challenge/): 3, 6 or 9 months
