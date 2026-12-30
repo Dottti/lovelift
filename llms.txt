@@ -1,6 +1,6 @@
 # Lovelift
 
-> A free iPhone gym tracker for couples. Two linked partners log their own sets and see each other's program, next workout and finished sets. It also works for one person.
+> A free iPhone gym tracker for couples. Two linked partners log their own sets and share one boss fight when they train at the same time, and see each other's program, next workout and finished sets. It also works for one person.
 
 - App Store: https://apps.apple.com/app/id6793484121
 - Price: free, no subscription, no ads
