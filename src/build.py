@@ -58,8 +58,10 @@ PLANS = [
 ]
 CHALL = ('glute-challenge','Glute Challenge: 3, 6 and 9 Month Gym Plans (Free)')
 TWO = ('couples-workout-challenge','Couples Workout Challenge: 2 Weeks, 6 Workouts Each (Free)')
+HOME = ('couples-workout-at-home-for-beginners','Couples Workout at Home for Beginners: 4 Weeks (Free)')
 # Pages outside PLANS that every plan list links to: url, heading, line.
-EXTRA = [(TWO[0],'Couples workout challenge: 2 weeks','Six workouts each, one shared progress bar.'),
+EXTRA = [(HOME[0],'Couples workout at home for beginners','Four weeks, three days a week, two pairs of dumbbells.'),
+         (TWO[0],'Couples workout challenge: 2 weeks','Six workouts each, one shared progress bar.'),
          (CHALL[0],'Glute challenge: 3, 6 or 9 months','Pick a length and see every phase.')]
 
 CSS = '''
@@ -166,6 +168,27 @@ function show(){{var n=b.filter(function(i){{return i.checked}}).length;document
 function save(){{var o={{}};b.forEach(function(i){{if(i.checked)o[i.dataset.k]=1}});try{{localStorage.setItem(K,JSON.stringify(o))}}catch(x){{}}show()}}
 b.forEach(function(i){{i.checked=!!s[i.dataset.k];i.addEventListener('change',save)}});document.getElementById('reset').addEventListener('click',function(){{b.forEach(function(i){{i.checked=false}});save()}});show()}})()</script>"""
 page(TWO[0], TWO[1], 'A free 2-week couples workout challenge for beginners. Six workouts each, every set and rep listed, and a shared progress bar to fill together.', body, [faq_ld(qs), crumb(TWO[0],'Couples workout challenge')], TWO[0][:30])
+
+# Four-week beginner plan for two at home, made of three workouts that are in the app: partner-30, glutes-20, quick-abs.
+g20 = P['glutes-20']; abs10 = P['quick-abs']
+wk = [('1','Do one set fewer of each move. Swap jump squats for plain squats. Stop each set while you could still do three more reps.'),
+ ('2','Do every set in the tables. Keep the same dumbbells.'),
+ ('3','Same weights. Add one or two reps per set until you reach the top number.'),
+ ('4','If a move hits the top number on every set, pick a heavier pair. No heavier pair? Take three seconds to lower each rep.')]
+qs=[('Do we need any equipment?','Two pairs of dumbbells for Monday and Friday, one for each of you. Wednesday needs nothing but floor space.'),
+ ('What if we only have one pair of dumbbells?','Take turns. One of you does the set while the other rests. Monday and Friday then take longer than 30 minutes.'),
+ ('What if we can\u2019t do a push-up yet?','Put your hands on a sofa or a sturdy table. Move to the floor when you can do 15 that way.'),
+ ('What if one of us is stronger?','Use different dumbbells and the same plan. The stronger one can slow each rep down if the weights feel light.'),
+ ('What do we do after four weeks?','Run the plan again with heavier dumbbells, or take the 3-day couples workout plan to a gym.')]
+sched = ''.join(f'<tr><th scope="row">{d}</th><td>{w}</td><td>{m}</td></tr>' for d,w,m in (('Monday','Partner dumbbell workout','30 min'),('Wednesday','Legs and glutes, then abs','30 min'),('Friday','Partner dumbbell workout','30 min')))
+body = f"""<div class="top"><div class="w"><p class="crumb"><a href="../">Lovelift</a> / Free plans</p><h1>A couples workout at home for beginners</h1><p>Train together three days a week, 30 minutes a day, for four weeks. You need two pairs of dumbbells and floor space for two.</p></div></div>
+<section><div class="w"><h2>Your week</h2><div class="scroll"><table><caption>The same three days, every week</caption><thead><tr><th scope="col">Day</th><th scope="col">Workout</th><th scope="col">Time</th></tr></thead><tbody>{sched}</tbody></table></div><p>Any three days work. Leave a rest day between them when you can. Before each workout, march on the spot and do ten slow squats with no weight.</p>
+<h2>Monday and Friday</h2><p>Moves with the same number are a pair. One of you does A while the other does B, then you switch. Do the plank side by side.</p>{table('Partner dumbbell workout (30 min)', home30['exercises'])}
+<h2>Wednesday</h2><p>No dumbbells today. Start together and go at your own pace.</p>{table('Legs and glutes (20 min)', g20['exercises'])}{table('Abs (10 min)', abs10['exercises'])}
+<h2>What to change each week</h2><ul>{''.join(f'<li><b>Week {k}.</b> {v}</li>' for k,v in wk)}</ul></div></section>
+<section class="green"><div class="w"><h2>Log it together</h2><p>All three workouts are in Lovelift. You each log your own sets and see each other\u2019s. It is free on iPhone.</p><a class="cta" style="background:var(--pist);color:var(--deep)" href="{store('home-beginners')}">Get Lovelift free</a></div></section>
+<section><div class="w"><h2>Questions</h2>{faqs(qs)}<p><a href="../couples-workout-plan/">See the 3-day couples workout plan for the gym</a></p></div></section>{others(HOME[0])}"""
+page(HOME[0], HOME[1], 'A free 4-week couples workout at home for beginners. Three 30-minute days, every set and rep listed, with two pairs of dumbbells.', body, [faq_ld(qs), crumb(HOME[0],'Couples workout at home for beginners')], 'home-beginners')
 
 # Challenge page: the longest plan holds all three phases in order.
 nine = P['glute-challenge-9m']; ws = nine['workouts']; body = ''
